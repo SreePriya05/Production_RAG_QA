@@ -1,0 +1,14 @@
+# Delivery Handbook
+
+## Scope
+NovaTech Solutions uses this delivery handbook for its 2026 operations. The Engineering team owns this guidance and reviews exceptions.
+
+## Planning
+Each development sprint lasts 14 days.
+
+## Procedure
+The team reviews unfinished work during planning.
+
+| Review owner | Review cycle |
+|---|---|
+| Engineering | Annual |

@@ -1,0 +1,14 @@
+# Privacy Requests
+
+## Scope
+NovaTech Solutions uses this privacy requests for its 2026 operations. The Legal team owns this guidance and reviews exceptions.
+
+## Requests
+Privacy requests go to privacy@novatech.example.
+
+## Procedure
+Include the request type and preferred contact channel.
+
+| Review owner | Review cycle |
+|---|---|
+| Legal | Annual |

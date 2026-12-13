@@ -1,0 +1,14 @@
+# Cloud Storage Policy
+
+## Scope
+NovaTech Solutions uses this cloud storage policy for its 2026 operations. The IT team owns this guidance and reviews exceptions.
+
+## Quota
+The personal cloud storage quota is 50 GB.
+
+## Procedure
+Move shared project files to the team workspace.
+
+| Review owner | Review cycle |
+|---|---|
+| IT | Annual |

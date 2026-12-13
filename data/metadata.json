@@ -1,0 +1,482 @@
+{
+  "hr_travel.pdf": {
+    "doc_id": "hr_travel",
+    "title": "Travel and Expense Policy",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "hr_leave.docx": {
+    "doc_id": "hr_leave",
+    "title": "Annual Leave Handbook",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "hr_parental.md": {
+    "doc_id": "hr_parental",
+    "title": "Family Benefits",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "hr_orientation.txt": {
+    "doc_id": "hr_orientation",
+    "title": "Intern Handbook",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "hr_wellness.pdf": {
+    "doc_id": "hr_wellness",
+    "title": "Wellness Programme",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "hr_salary.docx": {
+    "doc_id": "hr_salary",
+    "title": "Compensation Review",
+    "department": "HR",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "executive",
+      "hr_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "hr_hiring.md": {
+    "doc_id": "hr_hiring",
+    "title": "Recruitment Guide",
+    "department": "HR",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "executive",
+      "hr_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_q3.pdf": {
+    "doc_id": "finance_q3",
+    "title": "Q3 Financial Report",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive",
+      "finance_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_budget.docx": {
+    "doc_id": "finance_budget",
+    "title": "Annual Operating Budget",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive",
+      "finance_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_forecast.md": {
+    "doc_id": "finance_forecast",
+    "title": "Quarterly Outlook",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive",
+      "finance_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_invoices.txt": {
+    "doc_id": "finance_invoices",
+    "title": "Supplier Payments",
+    "department": "Finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_audit.pdf": {
+    "doc_id": "finance_audit",
+    "title": "Internal Audit Calendar",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive",
+      "finance_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_reserve.docx": {
+    "doc_id": "finance_reserve",
+    "title": "Treasury Reserve Policy",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "finance_margin.md": {
+    "doc_id": "finance_margin",
+    "title": "Profitability Summary",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive",
+      "finance_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_deploy.pdf": {
+    "doc_id": "engineering_deploy",
+    "title": "Release Guide",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_review.docx": {
+    "doc_id": "engineering_review",
+    "title": "Code Review Guidelines",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_availability.md": {
+    "doc_id": "engineering_availability",
+    "title": "Service Objectives",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_sprint.txt": {
+    "doc_id": "engineering_sprint",
+    "title": "Delivery Handbook",
+    "department": "Engineering",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_coverage.pdf": {
+    "doc_id": "engineering_coverage",
+    "title": "Testing Standards",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_runtime.docx": {
+    "doc_id": "engineering_runtime",
+    "title": "Application Platform",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "engineering_rotation.md": {
+    "doc_id": "engineering_rotation",
+    "title": "On Call Handbook",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_nda.pdf": {
+    "doc_id": "legal_nda",
+    "title": "Confidentiality Agreements",
+    "department": "Legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_retention.docx": {
+    "doc_id": "legal_retention",
+    "title": "Records Schedule",
+    "department": "Legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_vendor.md": {
+    "doc_id": "legal_vendor",
+    "title": "Vendor Agreement Review",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "executive",
+      "legal_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_privacy.txt": {
+    "doc_id": "legal_privacy",
+    "title": "Privacy Requests",
+    "department": "Legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_brand.pdf": {
+    "doc_id": "legal_brand",
+    "title": "Brand Permissions",
+    "department": "Legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_dispute.docx": {
+    "doc_id": "legal_dispute",
+    "title": "Dispute Procedures",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "executive",
+      "legal_manager"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "legal_acquisition.md": {
+    "doc_id": "legal_acquisition",
+    "title": "Acquisition Planning",
+    "department": "Legal",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_help.pdf": {
+    "doc_id": "it_help",
+    "title": "Service Desk Guide",
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_laptop.docx": {
+    "doc_id": "it_laptop",
+    "title": "Equipment Lifecycle",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_wifi.md": {
+    "doc_id": "it_wifi",
+    "title": "Visitor Handbook",
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_storage.txt": {
+    "doc_id": "it_storage",
+    "title": "Cloud Storage Policy",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_loan.pdf": {
+    "doc_id": "it_loan",
+    "title": "Device Lending",
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr_manager",
+      "finance_manager",
+      "engineer",
+      "legal_manager",
+      "it_admin",
+      "executive"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_backup.docx": {
+    "doc_id": "it_backup",
+    "title": "Backup Schedule",
+    "department": "IT",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "executive",
+      "it_admin"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "it_tickets.md": {
+    "doc_id": "it_tickets",
+    "title": "Service Desk Escalation",
+    "department": "IT",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "executive",
+      "it_admin"
+    ],
+    "last_updated": "2026-10-15"
+  }
+}

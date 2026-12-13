@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.tools/
+.venv/
+storage/
+logs/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.mp4
+*.zip

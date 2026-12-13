@@ -1,0 +1,33 @@
+name: RAG quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      regression:
+        type: boolean
+        default: false
+        description: Demonstrate a failing retrieval gate
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python rag_pipeline.py
+      - run: python -m pytest -q
+      - name: Evaluate hybrid search and enforce quality gates
+        run: python -m evals.run ${{ inputs.regression && '--regression' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evaluation
+          path: reports/

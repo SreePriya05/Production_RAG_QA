@@ -1,0 +1,14 @@
+# Supplier Payments
+
+## Scope
+NovaTech Solutions uses this supplier payments for its 2026 operations. The Finance team owns this guidance and reviews exceptions.
+
+## Invoices
+Supplier invoices are paid within 30 days.
+
+## Procedure
+Payments require a matching purchase order.
+
+| Review owner | Review cycle |
+|---|---|
+| Finance | Annual |
